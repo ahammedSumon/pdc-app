@@ -12,6 +12,9 @@ dependencies:
     sdk: flutter
   cupertino_icons: ^1.0.8
 
+  # For environment variables
+  flutter_dotenv: ^5.1.0
+
   # 🔥 Firebase core
   firebase_core: ^2.27.0
 

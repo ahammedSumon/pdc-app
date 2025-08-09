@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:http/http.dart' as http;
@@ -51,8 +52,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
   Future<void> payForCourses() async {
     setState(() { isPaying = true; });
     final totalAmount = getTotalAmount().toStringAsFixed(0);
-    final storeId = 'onlin685eade6e555d';
-    final storePass = 'onlin685eade6e555d@ssl';
+    final storeId = dotenv.env['SSL_STORE_ID'] ?? '';
+    final storePass = dotenv.env['SSL_STORE_PASS'] ?? '';
     final tranId = DateTime.now().millisecondsSinceEpoch.toString();
     final url = Uri.parse('https://sandbox.sslcommerz.com/gwprocess/v4/api.php');
 
