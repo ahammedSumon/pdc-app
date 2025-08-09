@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "553411739590",
+    "project_id": "pdc-mobile-app",
+    "storage_bucket": "pdc-mobile-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553411739590:android:8f2dd2d635c1286ab87cc7",
+        "android_client_info": {
+          "package_name": "com.example.pdc_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBa6A-W6_nkN5wOjL8_iiKhgvHRDSc_lxw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
